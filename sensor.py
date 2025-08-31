@@ -1,0 +1,2 @@
+print("Smart forming project")
+
